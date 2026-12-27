@@ -1,0 +1,14 @@
+interface:
+  display_name: Client Blog Publish Prep
+  short_description: Research, optimize, and format blogs for WordPress
+  default_prompt: Use $client-blog-publish-prep to optimize my client blog and complete
+    the WordPress automation submission template.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
